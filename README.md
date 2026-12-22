@@ -5,8 +5,8 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 
 ## 👩‍🎓 Student Details
 
-- **Student Name:** Shravani Patil
-- **Roll Number / PRN:** 62
+- **Student Name:** Gayatri patil
+- **Roll Number / PRN:** 66
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** CSE & DS
 - **Academic Year:** 2026-2027
